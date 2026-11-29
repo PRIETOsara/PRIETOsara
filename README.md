@@ -1,1 +1,1 @@
-![CJ](assets/cj.gif)
+![CJ](tenor.gif)
